@@ -1,0 +1,21 @@
+﻿# Entorno virtual y caché de Python
+venv_qwen/
+__pycache__/
+*.py[cod]
+
+# Audios y datasets pesados
+*.wav
+*.mp3
+*.ogg
+*.opus
+dataset_qwen_aus.json
+
+# Checkpoints y pesos pesados (descomenta si quieres subir los adaptadores LoRA pequeños)
+checkpoint-*/
+*.bin
+*.pt
+*.safetensors
+
+# Archivos de salida temporales
+*.csv
+*.png
